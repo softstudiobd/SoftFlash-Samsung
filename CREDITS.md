@@ -40,3 +40,8 @@ Bundled binaries (TWRP, OrangeFox, Magisk) remain under their own
 licenses, mostly GPLv3, and are not relicensed by SoftFlash. Their
 source is available from the projects above. SoftFlash's own code is
 MIT licensed (see LICENSE).
+
+
+## Contributors
+
+- Muse (Meta AI) — co-author, development assistance
