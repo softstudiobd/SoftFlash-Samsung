@@ -1,0 +1,29 @@
+# Signing secrets - never commit
+signing/
+*.jks
+*.keystore
+password.txt
+*password*
+
+# Local downloads and blocked/reference trees
+downloads/
+samloader-src/
+.venv-samloader/
+
+# Build output
+build/
+*.apk
+*.aab
+.gradle/
+local.properties
+
+# Bundled binaries (third-party, fetched locally)
+assets/*.img
+assets/*.zip
+assets/*.tar
+assets/magisk/stub.apk
+jniLibs/**/*.so
+*.img
+*.tar
+*.tar.md5
+*.zip
