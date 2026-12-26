@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Samsung vendor 0x04E8 = 1256. Download-mode PIDs + generic Samsung. -->
+    <usb-device vendor-id="1256" product-id="26717" />
+    <usb-device vendor-id="1256" product-id="26113" />
+    <usb-device vendor-id="1256" product-id="26819" />
+    <usb-device vendor-id="1256" product-id="26863" />
+    <usb-device vendor-id="1256" />
+</resources>
