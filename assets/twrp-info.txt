@@ -1,0 +1,6 @@
+TWRP 3.7.1 on7xelte (J7 Prime) by Batuhantrkgl, build 2024-03-01
+Source: https://github.com/batuhantrkgl/releases/releases/tag/TWRP-3.7.1-Exynos7870-Stable
+File: TWRP-3.7.1-on7xelte-@Batuhantrkgl.img
+Size: 30433280 bytes
+SHA256: b06210ebbad41cdcd89fb1c7d95e1f62dfb3dabeda52de310996f4101283e245
+Verified inside ramdisk: ro.product.device=on7xelte, ro.product.model=Samsung Galaxy J7 Prime
