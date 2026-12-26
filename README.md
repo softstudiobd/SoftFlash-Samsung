@@ -79,3 +79,9 @@ relicensed by this project.
 
 No warranty. Flashing is at your own risk. Samsung, Galaxy, Odin and Knox
 are trademarks of Samsung Electronics. This is an unofficial community tool.
+
+
+## Contributors
+
+- Razibul Islam (SoftStudio)
+- Muse (Meta AI) — co-author, development assistance
